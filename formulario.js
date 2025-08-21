@@ -1,4 +1,17 @@
-var formulario = document.querySelector("#form")
+// Referencias al DOM
+const form = document.querySelector('.formulario');
+const nameInput = document.querySelector('#name');
+const ageInput = document.querySelector('#age');
+const natSelect = document.querySelector('#nationality');
+const listContainer = document.querySelector('#lista-de-invitados');
+
+// Mapa de nacionalidades
+const NATIONALITIES = {
+  ar: 'Argentina',
+  mx: 'Mexicana',
+  per: 'Peruana',
+  vnzl: 'Venezolana',
+};
 
 formulario.onsubmit = function(e) {
 
